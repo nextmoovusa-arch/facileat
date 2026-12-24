@@ -1,0 +1,37 @@
+{
+ "name": "Facil’eat",
+ "short_name": "Facil’eat",
+ "description": "Facil’eat, l’application simple pour les restaurants, boulangeries, boucheries et autres métiers de bouche : carte, recettes, stock, équipe, réservations et factures au même endroit. Version de démonstration.",
+ "lang": "fr",
+ "start_url": "./#apps",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#3b1233",
+ "theme_color": "#3b1233",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
